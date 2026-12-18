@@ -63,6 +63,7 @@ const { chromium } = require("playwright"),
   check("Count products", 6, names.length);
   for (let i = 0; i < 6; i++) {
     await el("inventory-item-name").nth(i).click();
+    await el("back-to-products").waitFor();
     check(
       "Open " + names[i] + " and compare detail price",
       prices[i],
@@ -75,6 +76,7 @@ const { chromium } = require("playwright"),
       await read("shopping-cart-badge"),
     );
     await click("back-to-products");
+    await el("product-sort-container").waitFor();
   }
   for (let mode of ["za", "az", "lohi", "hilo"]) {
     await el("product-sort-container").selectOption(mode);
@@ -94,6 +96,7 @@ const { chromium } = require("playwright"),
   area = "Cart";
   await p.reload();
   await click("shopping-cart-link");
+  await el("checkout").waitFor();
   check("Reload and open full cart", 6, await el("inventory-item").count());
   for (let i = 5; i >= 0; i--) {
     let item = el("inventory-item").filter({ hasText: names[i] });
@@ -103,6 +106,7 @@ const { chromium } = require("playwright"),
       await item.locator(".inventory_item_price").innerText(),
     );
     await item.locator("button").click();
+    await item.waitFor({state:"hidden"});
     check(
       "Remove " + names[i] + " and recount lines",
       i,
@@ -115,11 +119,14 @@ const { chromium } = require("playwright"),
     await el("shopping-cart-badge").count(),
   );
   await click("continue-shopping");
+  await el("product-sort-container").waitFor();
   check("Continue shopping", "Products", await read("title"));
   area = "Checkout";
   await click("add-to-cart-sauce-labs-backpack");
   await click("shopping-cart-link");
+  await el("checkout").waitFor();
   await click("checkout");
+  await el("firstName").waitFor();
   check(
     "Check out one backpack",
     "Checkout: Your Information",
@@ -162,6 +169,7 @@ const { chromium } = require("playwright"),
     await read("complete-header"),
   );
   await click("back-to-products");
+  await el("product-sort-container").waitFor();
   check(
     "Return to catalog after purchase",
     0,
@@ -169,6 +177,7 @@ const { chromium } = require("playwright"),
   );
   await p.click("#react-burger-menu-btn");
   await click("logout-sidebar-link");
+  await el("login-button").waitFor();
   check(
     "Log out and inspect login control",
     true,
@@ -183,4 +192,5 @@ const { chromium } = require("playwright"),
     JSON.stringify({ start, duration: Date.now() - start, rows }, null, 2),
   );
   await b.close();
+  if(rows.length!==55||rows.some(x=>x.result==="fail")) process.exitCode=1;
 })();
