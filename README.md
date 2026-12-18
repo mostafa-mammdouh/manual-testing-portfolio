@@ -8,7 +8,7 @@ Follow 55 browser-assisted checks from invalid login through checkout, with risk
 
 ## Recorded GitHub Actions run
 
-[55 checks passed, none failed or skipped](https://github.com/mostafa-mammdouh/manual-testing-portfolio/actions/runs/50322298365) on 2026-12-18 UTC. Job duration including setup was 52s.
+[55 checks passed, none failed or skipped](https://github.com/mostafa-mammdouh/manual-testing-portfolio/actions/runs/50337926235) on 2026-12-18 UTC. Job duration including setup was 50s.
 
 The Chromium replay completed 55 ordered checks with no mismatches. Expected values come from the case list. The exploratory charter is separate.
 
