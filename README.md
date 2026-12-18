@@ -2,13 +2,13 @@
 
 Follow 55 browser-assisted checks from invalid login through checkout, with risk priorities and a release recommendation.
 
-## Recorded local run
+## Recorded GitHub Actions run
 
-2026-12-18 · 55 passed · 0 failed · 0 skipped · 18.32s
+[55 checks passed, none failed or skipped](https://github.com/mostafa-mammdouh/manual-testing-portfolio/actions/runs/50322298365) on 2026-12-18 UTC. Job duration including setup was 52s.
 
-Chromium · SauceDemo · Sequential replay
+The Chromium replay completed 55 ordered checks with no mismatches. Expected values come from the case list. The exploratory charter is separate.
 
-[Execution report](report.html) · [Screenshot](overview.png) · [Workflow runs](https://github.com/mostafa-mammdouh/manual-testing-portfolio/actions)
+[CI report](report.html) · [Earlier local results](local-report.html) · [Screenshot](overview.png) · [Workflow runs](https://github.com/mostafa-mammdouh/manual-testing-portfolio/actions)
 
 ## Architecture
 
