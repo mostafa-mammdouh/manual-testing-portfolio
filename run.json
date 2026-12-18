@@ -1,0 +1,446 @@
+{
+  "start": 1797600972699,
+  "duration": 18318,
+  "rows": [
+    {
+      "id": 1,
+      "area": "Access",
+      "action": "Submit blank user with blank password",
+      "expected": "Username is required",
+      "actual": "Username is required",
+      "result": "pass"
+    },
+    {
+      "id": 2,
+      "area": "Access",
+      "action": "Submit standard_user with blank password",
+      "expected": "Password is required",
+      "actual": "Password is required",
+      "result": "pass"
+    },
+    {
+      "id": 3,
+      "area": "Access",
+      "action": "Submit blank user with demo password",
+      "expected": "Username is required",
+      "actual": "Username is required",
+      "result": "pass"
+    },
+    {
+      "id": 4,
+      "area": "Access",
+      "action": "Submit standard_user with wrong password",
+      "expected": "do not match",
+      "actual": "do not match",
+      "result": "pass"
+    },
+    {
+      "id": 5,
+      "area": "Access",
+      "action": "Submit locked_out_user with demo password",
+      "expected": "locked out",
+      "actual": "locked out",
+      "result": "pass"
+    },
+    {
+      "id": 6,
+      "area": "Access",
+      "action": "Submit x with demo password",
+      "expected": "do not match",
+      "actual": "do not match",
+      "result": "pass"
+    },
+    {
+      "id": 7,
+      "area": "Access",
+      "action": "Dismiss alert",
+      "expected": 0,
+      "actual": 0,
+      "result": "pass"
+    },
+    {
+      "id": 8,
+      "area": "Access",
+      "action": "Submit standard user with demo password",
+      "expected": "Products",
+      "actual": "Products",
+      "result": "pass"
+    },
+    {
+      "id": 9,
+      "area": "Inventory",
+      "action": "Count products",
+      "expected": 6,
+      "actual": 6,
+      "result": "pass"
+    },
+    {
+      "id": 10,
+      "area": "Inventory",
+      "action": "Open Sauce Labs Backpack and compare detail price",
+      "expected": "$29.99",
+      "actual": "$29.99",
+      "result": "pass"
+    },
+    {
+      "id": 11,
+      "area": "Inventory",
+      "action": "Add Sauce Labs Backpack from details and inspect badge",
+      "expected": "1",
+      "actual": "1",
+      "result": "pass"
+    },
+    {
+      "id": 12,
+      "area": "Inventory",
+      "action": "Open Sauce Labs Bike Light and compare detail price",
+      "expected": "$9.99",
+      "actual": "$9.99",
+      "result": "pass"
+    },
+    {
+      "id": 13,
+      "area": "Inventory",
+      "action": "Add Sauce Labs Bike Light from details and inspect badge",
+      "expected": "2",
+      "actual": "2",
+      "result": "pass"
+    },
+    {
+      "id": 14,
+      "area": "Inventory",
+      "action": "Open Sauce Labs Bolt T-Shirt and compare detail price",
+      "expected": "$15.99",
+      "actual": "$15.99",
+      "result": "pass"
+    },
+    {
+      "id": 15,
+      "area": "Inventory",
+      "action": "Add Sauce Labs Bolt T-Shirt from details and inspect badge",
+      "expected": "3",
+      "actual": "3",
+      "result": "pass"
+    },
+    {
+      "id": 16,
+      "area": "Inventory",
+      "action": "Open Sauce Labs Fleece Jacket and compare detail price",
+      "expected": "$49.99",
+      "actual": "$49.99",
+      "result": "pass"
+    },
+    {
+      "id": 17,
+      "area": "Inventory",
+      "action": "Add Sauce Labs Fleece Jacket from details and inspect badge",
+      "expected": "4",
+      "actual": "4",
+      "result": "pass"
+    },
+    {
+      "id": 18,
+      "area": "Inventory",
+      "action": "Open Sauce Labs Onesie and compare detail price",
+      "expected": "$7.99",
+      "actual": "$7.99",
+      "result": "pass"
+    },
+    {
+      "id": 19,
+      "area": "Inventory",
+      "action": "Add Sauce Labs Onesie from details and inspect badge",
+      "expected": "5",
+      "actual": "5",
+      "result": "pass"
+    },
+    {
+      "id": 20,
+      "area": "Inventory",
+      "action": "Open Test.allTheThings() T-Shirt (Red) and compare detail price",
+      "expected": "$15.99",
+      "actual": "$15.99",
+      "result": "pass"
+    },
+    {
+      "id": 21,
+      "area": "Inventory",
+      "action": "Add Test.allTheThings() T-Shirt (Red) from details and inspect badge",
+      "expected": "6",
+      "actual": "6",
+      "result": "pass"
+    },
+    {
+      "id": 22,
+      "area": "Inventory",
+      "action": "Select sort za",
+      "expected": "Test.allTheThings() T-Shirt (Red), Sauce Labs Onesie, Sauce Labs Fleece Jacket, Sauce Labs Bolt T-Shirt, Sauce Labs Bike Light, Sauce Labs Backpack",
+      "actual": "Test.allTheThings() T-Shirt (Red), Sauce Labs Onesie, Sauce Labs Fleece Jacket, Sauce Labs Bolt T-Shirt, Sauce Labs Bike Light, Sauce Labs Backpack",
+      "result": "pass"
+    },
+    {
+      "id": 23,
+      "area": "Inventory",
+      "action": "Select sort az",
+      "expected": "Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket, Sauce Labs Onesie, Test.allTheThings() T-Shirt (Red)",
+      "actual": "Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket, Sauce Labs Onesie, Test.allTheThings() T-Shirt (Red)",
+      "result": "pass"
+    },
+    {
+      "id": 24,
+      "area": "Inventory",
+      "action": "Select sort lohi",
+      "expected": "$7.99, $9.99, $15.99, $15.99, $29.99, $49.99",
+      "actual": "$7.99, $9.99, $15.99, $15.99, $29.99, $49.99",
+      "result": "pass"
+    },
+    {
+      "id": 25,
+      "area": "Inventory",
+      "action": "Select sort hilo",
+      "expected": "$49.99, $29.99, $15.99, $15.99, $9.99, $7.99",
+      "actual": "$49.99, $29.99, $15.99, $15.99, $9.99, $7.99",
+      "result": "pass"
+    },
+    {
+      "id": 26,
+      "area": "Cart",
+      "action": "Reload and open full cart",
+      "expected": 6,
+      "actual": 6,
+      "result": "pass"
+    },
+    {
+      "id": 27,
+      "area": "Cart",
+      "action": "Compare cart price for Test.allTheThings() T-Shirt (Red)",
+      "expected": "$15.99",
+      "actual": "$15.99",
+      "result": "pass"
+    },
+    {
+      "id": 28,
+      "area": "Cart",
+      "action": "Remove Test.allTheThings() T-Shirt (Red) and recount lines",
+      "expected": 5,
+      "actual": 5,
+      "result": "pass"
+    },
+    {
+      "id": 29,
+      "area": "Cart",
+      "action": "Compare cart price for Sauce Labs Onesie",
+      "expected": "$7.99",
+      "actual": "$7.99",
+      "result": "pass"
+    },
+    {
+      "id": 30,
+      "area": "Cart",
+      "action": "Remove Sauce Labs Onesie and recount lines",
+      "expected": 4,
+      "actual": 4,
+      "result": "pass"
+    },
+    {
+      "id": 31,
+      "area": "Cart",
+      "action": "Compare cart price for Sauce Labs Fleece Jacket",
+      "expected": "$49.99",
+      "actual": "$49.99",
+      "result": "pass"
+    },
+    {
+      "id": 32,
+      "area": "Cart",
+      "action": "Remove Sauce Labs Fleece Jacket and recount lines",
+      "expected": 3,
+      "actual": 3,
+      "result": "pass"
+    },
+    {
+      "id": 33,
+      "area": "Cart",
+      "action": "Compare cart price for Sauce Labs Bolt T-Shirt",
+      "expected": "$15.99",
+      "actual": "$15.99",
+      "result": "pass"
+    },
+    {
+      "id": 34,
+      "area": "Cart",
+      "action": "Remove Sauce Labs Bolt T-Shirt and recount lines",
+      "expected": 2,
+      "actual": 2,
+      "result": "pass"
+    },
+    {
+      "id": 35,
+      "area": "Cart",
+      "action": "Compare cart price for Sauce Labs Bike Light",
+      "expected": "$9.99",
+      "actual": "$9.99",
+      "result": "pass"
+    },
+    {
+      "id": 36,
+      "area": "Cart",
+      "action": "Remove Sauce Labs Bike Light and recount lines",
+      "expected": 1,
+      "actual": 1,
+      "result": "pass"
+    },
+    {
+      "id": 37,
+      "area": "Cart",
+      "action": "Compare cart price for Sauce Labs Backpack",
+      "expected": "$29.99",
+      "actual": "$29.99",
+      "result": "pass"
+    },
+    {
+      "id": 38,
+      "area": "Cart",
+      "action": "Remove Sauce Labs Backpack and recount lines",
+      "expected": 0,
+      "actual": 0,
+      "result": "pass"
+    },
+    {
+      "id": 39,
+      "area": "Cart",
+      "action": "Inspect badge after last removal",
+      "expected": 0,
+      "actual": 0,
+      "result": "pass"
+    },
+    {
+      "id": 40,
+      "area": "Cart",
+      "action": "Continue shopping",
+      "expected": "Products",
+      "actual": "Products",
+      "result": "pass"
+    },
+    {
+      "id": 41,
+      "area": "Checkout",
+      "action": "Check out one backpack",
+      "expected": "Checkout: Your Information",
+      "actual": "Checkout: Your Information",
+      "result": "pass"
+    },
+    {
+      "id": 42,
+      "area": "Checkout",
+      "action": "Continue with blank / blank / blank",
+      "expected": "Error: First Name is required",
+      "actual": "Error: First Name is required",
+      "result": "pass"
+    },
+    {
+      "id": 43,
+      "area": "Checkout",
+      "action": "Continue with A / blank / blank",
+      "expected": "Error: Last Name is required",
+      "actual": "Error: Last Name is required",
+      "result": "pass"
+    },
+    {
+      "id": 44,
+      "area": "Checkout",
+      "action": "Continue with A / B / blank",
+      "expected": "Error: Postal Code is required",
+      "actual": "Error: Postal Code is required",
+      "result": "pass"
+    },
+    {
+      "id": 45,
+      "area": "Checkout",
+      "action": "Continue with blank / B / 0",
+      "expected": "Error: First Name is required",
+      "actual": "Error: First Name is required",
+      "result": "pass"
+    },
+    {
+      "id": 46,
+      "area": "Checkout",
+      "action": "Continue with A / blank / 0",
+      "expected": "Error: Last Name is required",
+      "actual": "Error: Last Name is required",
+      "result": "pass"
+    },
+    {
+      "id": 47,
+      "area": "Checkout",
+      "action": "Submit A / B / 0 and inspect title",
+      "expected": "Checkout: Overview",
+      "actual": "Checkout: Overview",
+      "result": "pass"
+    },
+    {
+      "id": 48,
+      "area": "Checkout",
+      "action": "Submit A / B / 0 and inspect inventory-item-name",
+      "expected": "Sauce Labs Backpack",
+      "actual": "Sauce Labs Backpack",
+      "result": "pass"
+    },
+    {
+      "id": 49,
+      "area": "Checkout",
+      "action": "Submit A / B / 0 and inspect item-quantity",
+      "expected": "1",
+      "actual": "1",
+      "result": "pass"
+    },
+    {
+      "id": 50,
+      "area": "Checkout",
+      "action": "Submit A / B / 0 and inspect subtotal-label",
+      "expected": "Item total: $29.99",
+      "actual": "Item total: $29.99",
+      "result": "pass"
+    },
+    {
+      "id": 51,
+      "area": "Checkout",
+      "action": "Submit A / B / 0 and inspect tax-label",
+      "expected": "Tax: $2.40",
+      "actual": "Tax: $2.40",
+      "result": "pass"
+    },
+    {
+      "id": 52,
+      "area": "Checkout",
+      "action": "Submit A / B / 0 and inspect total-label",
+      "expected": "Total: $32.39",
+      "actual": "Total: $32.39",
+      "result": "pass"
+    },
+    {
+      "id": 53,
+      "area": "Checkout",
+      "action": "Finish purchase",
+      "expected": "Thank you for your order!",
+      "actual": "Thank you for your order!",
+      "result": "pass"
+    },
+    {
+      "id": 54,
+      "area": "Checkout",
+      "action": "Return to catalog after purchase",
+      "expected": 0,
+      "actual": 0,
+      "result": "pass"
+    },
+    {
+      "id": 55,
+      "area": "Checkout",
+      "action": "Log out and inspect login control",
+      "expected": true,
+      "actual": true,
+      "result": "pass"
+    }
+  ]
+}
