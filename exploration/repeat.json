@@ -1,0 +1,91 @@
+{
+  "browser": "Chromium 161.0.8219.4",
+  "origin": "https://www.saucedemo.com/",
+  "stay": true,
+  "observations": [
+    {
+      "time": "2026-12-18T16:25:38.264Z",
+      "tab": "B",
+      "step": "01-cart",
+      "screen": "Your Cart",
+      "items": "Sauce Labs Backpack | Sauce Labs Bike Light",
+      "badge": "2",
+      "subtotal": "",
+      "tax": "",
+      "total": "",
+      "canFinish": false
+    },
+    {
+      "time": "2026-12-18T16:25:38.565Z",
+      "tab": "A",
+      "step": "02-review",
+      "screen": "Checkout: Overview",
+      "items": "Sauce Labs Backpack | Sauce Labs Bike Light",
+      "badge": "2",
+      "subtotal": "Item total: $39.98",
+      "tax": "Tax: $3.20",
+      "total": "Total: $43.18",
+      "canFinish": true
+    },
+    {
+      "time": "2026-12-18T16:25:38.688Z",
+      "tab": "B",
+      "step": "04-removed",
+      "screen": "Your Cart",
+      "items": "Sauce Labs Backpack",
+      "badge": "1",
+      "subtotal": "",
+      "tax": "",
+      "total": "",
+      "canFinish": false
+    },
+    {
+      "time": "2026-12-18T16:25:38.976Z",
+      "tab": "B",
+      "step": "05-confirmed",
+      "screen": "Your Cart",
+      "items": "Sauce Labs Backpack",
+      "badge": "1",
+      "subtotal": "",
+      "tax": "",
+      "total": "",
+      "canFinish": false
+    },
+    {
+      "time": "2026-12-18T16:25:39.070Z",
+      "tab": "A",
+      "step": "06-return",
+      "screen": "Checkout: Overview",
+      "items": "Sauce Labs Backpack | Sauce Labs Bike Light",
+      "badge": "2",
+      "subtotal": "Item total: $39.98",
+      "tax": "Tax: $3.20",
+      "total": "Total: $43.18",
+      "canFinish": true
+    },
+    {
+      "time": "2026-12-18T16:25:49.207Z",
+      "tab": "A",
+      "step": "06-after-10s",
+      "screen": "Checkout: Overview",
+      "items": "Sauce Labs Backpack | Sauce Labs Bike Light",
+      "badge": "2",
+      "subtotal": "Item total: $39.98",
+      "tax": "Tax: $3.20",
+      "total": "Total: $43.18",
+      "canFinish": true
+    },
+    {
+      "time": "2026-12-18T16:25:49.570Z",
+      "tab": "A",
+      "step": "07-refreshed",
+      "screen": "Checkout: Overview",
+      "items": "Sauce Labs Backpack",
+      "badge": "1",
+      "subtotal": "Item total: $29.99",
+      "tax": "Tax: $2.40",
+      "total": "Total: $32.39",
+      "canFinish": true
+    }
+  ]
+}

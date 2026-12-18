@@ -34,7 +34,7 @@ Start with the login screen available and six seeded products. Execute the numbe
 
 ## Exploratory charter
 
-Spend 30 minutes on session consistency. Open a second tab, remove an item, navigate back during checkout and refresh both tabs. Compare cart lines, badge and final total before submitting. Capture timestamps, tabs, build information and minimal reproduction steps. Stop if stale state permits an incorrect total. This charter awaits human execution.
+Spend up to 30 minutes on session consistency. Open a second tab, remove an item, navigate back during checkout and refresh both tabs. Compare cart lines, badge and final total before submitting. Capture timestamps, tabs, build information and minimal reproduction steps. Stop if stale state permits an incorrect total. An agent-led session reached the stop condition. See [SD-01 and its evidence](EXPLORATION.md).
 
 ## Bug reports and triage
 
@@ -42,4 +42,4 @@ No confirmed product defects in this replay. Harness incident QA-01 occurred whe
 
 ## Execution, summary and readiness
 
-The linked HTML report and run.json record a browser-assisted sequential replay of 55 checkpoints. The overview screenshot captures the order before submission. All 55 passed in the recorded replay. Recommend proceeding to exploratory review for this demo flow. Hold broader sign-off pending human review, other browsers and any unresolved P0 issue. Re-run affected cases and smoke after changes.
+The linked HTML report and run.json record a browser-assisted sequential replay of 55 checkpoints. The overview screenshot captures the order before submission. All 55 passed in the recorded replay. The separate two-tab exploration exposed SD-01. Hold multi-tab checkout sign-off until the team verifies submission behavior and checks another browser engine. Re-run affected cases and smoke after changes.
